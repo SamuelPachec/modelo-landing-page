@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Sabor - Confeitaria Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Doce Sabor 🍰</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#produtos" class="nav-link">Produtos</a></li>
+                <li class="nav-item"><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                <li class="nav-item"><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Onde cada fatia conta uma doce história</h1>
+                <p>Bolos, doces e sobremesas feitos com paixão e os melhores ingredientes.</p>
+                <a href="#produtos" class="btn">Conheça Nossas Delícias</a>
+            </div>
+        </section>
+
+        <section id="produtos" class="section">
+            <div class="container">
+                <h2 class="section-title">Nossos Favoritos</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="media/Bolo de morango.jpg" alt="Bolo de Chocolate">
+                        <h3>Bolo de Chocolate Intenso</h3>
+                        <p>Massa fofinha de chocolate com recheio cremoso de brigadeiro gourmet.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="media/Biscoito.png" alt="Biscoito Amanteigado">
+                        <h3>Biscoitos Amanteigado</h3>
+                        <p>Perfeitos para festas.</p>
+                    </div>
+                    <div class="product-card">
+                        <img src="media/Pavê.png" alt="Pavê de Morango">
+                        <h3>Pavê de Morango</h3>
+                        <p>Cremoso e irresistível.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section section-alt">
+            <div class="container about-flex">
+                <div class="about-text">
+                    <h2 class="section-title">Feito com Amor e Tradição</h2>
+                    <p>A Doce Sabor nasceu do sonho de transformar momentos em memórias inesquecíveis. Usamos receitas de família passadas por gerações, combinando técnica e ingredientes de alta qualidade para criar doces que encantam o paladar e aquecem o coração. Cada bolo é uma obra de arte, feito especialmente para você.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/3671077/pexels-photo-3671077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Confeiteira decorando um bolo">
+                </div>
+            </div>
+        </section>
+        
+        <section id="depoimentos" class="section">
+            <div class="container">
+                <h2 class="section-title">O que nossos clientes dizem</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p>"O melhor bolo de aniversário que já comi! Todos os convidados elogiaram. Super recomendo!"</p>
+                        <h4>- Mariana L.</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Atendimento impecável e doces maravilhosos. Os cupcakes fizeram o maior sucesso na festa da minha filha."</p>
+                        <h4>- Ricardo S.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Faça sua Encomenda</h2>
+                <p class="contact-subtitle">Envie uma mensagem e retornaremos em breve para planejar seu doce perfeito.</p>
+                <form action="#" method="POST" class="contact-form">
+                    <input type="text" name="name" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <textarea name="message" rows="5" placeholder="Sua Mensagem (Ex: tipo de evento, sabores de interesse, etc.)" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Doce Sabor. Todos os direitos reservados.</p>
+            <div class="social-icons">
+                <a href="#"><i data-feather="instagram"></i></a>
+                <a href="#"><i data-feather="facebook"></i></a>
+                <a href="#"><i data-feather="whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      feather.replace()
+    </script>
+</body>
+</html>
